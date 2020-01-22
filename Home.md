@@ -1,5 +1,4 @@
-# Welcome to our repository
-## Team Members
+# Team Members
 |Sl. No|Name|USN No|Roll No|
 |---|---|---|---|
 |1|Nishant Halagatti|01FE19BCS111|1119|
